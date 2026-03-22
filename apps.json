@@ -1,0 +1,548 @@
+[
+  {
+    "id": 1,
+    "image": "https://api.iconify.design/mdi/check-circle-outline.svg",
+    "title": "TaskFlow Pro",
+    "companyName": "NexaSoft",
+    "description": "Advanced task management tool for productivity lovers.",
+    "size": 45,
+    "reviews": 1240,
+    "ratingAvg": 4.5,
+    "downloads": 50000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 660 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://api.iconify.design/mdi/image-edit-outline.svg",
+    "title": "PhotoSnap",
+    "companyName": "PixelCraft",
+    "description": "Edit and enhance your photos with powerful filters.",
+    "size": 60,
+    "reviews": 980,
+    "ratingAvg": 4.3,
+    "downloads": 42000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 390 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://api.iconify.design/mdi/code-tags.svg",
+    "title": "CodeMaster IDE",
+    "companyName": "DevHub",
+    "description": "Lightweight yet powerful IDE for developers.",
+    "size": 120,
+    "reviews": 2100,
+    "ratingAvg": 4.7,
+    "downloads": 75000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1225 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://api.iconify.design/mdi/notebook-outline.svg",
+    "title": "NoteSphere",
+    "companyName": "ThinkTech",
+    "description": "Organize your ideas and notes seamlessly.",
+    "size": 30,
+    "reviews": 870,
+    "ratingAvg": 4.2,
+    "downloads": 31000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 65 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 320 },
+      { "name": "5 star", "count": 280 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://api.iconify.design/mdi/cloud-sync-outline.svg",
+    "title": "CloudSync",
+    "companyName": "SkyNet Systems",
+    "description": "Secure cloud storage with instant sync.",
+    "size": 80,
+    "reviews": 1500,
+    "ratingAvg": 4.6,
+    "downloads": 67000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 835 }
+    ]
+  },
+
+  {
+    "id": 6,
+    "image": "https://api.iconify.design/mdi/play-circle-outline.svg",
+    "title": "MediaPlayer X",
+    "companyName": "StreamLab",
+    "description": "Smooth and powerful media player for all formats.",
+    "size": 55,
+    "reviews": 720,
+    "ratingAvg": 4.1,
+    "downloads": 28000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 260 },
+      { "name": "5 star", "count": 190 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://api.iconify.design/mdi/shield-lock-outline.svg",
+    "title": "SecureVault",
+    "companyName": "CyberSafe",
+    "description": "Keep your passwords and data secure.",
+    "size": 25,
+    "reviews": 640,
+    "ratingAvg": 4.4,
+    "downloads": 26000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 260 },
+      { "name": "5 star", "count": 200 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://api.iconify.design/mdi/calculator-variant-outline.svg",
+    "title": "QuickCalc",
+    "companyName": "MathCore",
+    "description": "Fast and accurate calculator app.",
+    "size": 15,
+    "reviews": 520,
+    "ratingAvg": 4.0,
+    "downloads": 19000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 105 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://api.iconify.design/mdi/palette-outline.svg",
+    "title": "DesignPad",
+    "companyName": "CreativeWorks",
+    "description": "Sketch and design with ease.",
+    "size": 95,
+    "reviews": 1320,
+    "ratingAvg": 4.6,
+    "downloads": 58000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 35 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 615 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://api.iconify.design/mdi/email-outline.svg",
+    "title": "MailBox Pro",
+    "companyName": "Connectix",
+    "description": "Efficient email client for professionals.",
+    "size": 70,
+    "reviews": 890,
+    "ratingAvg": 4.2,
+    "downloads": 33000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 250 }
+    ]
+  },
+
+  {
+    "id": 11,
+    "image": "https://api.iconify.design/mdi/video-outline.svg",
+    "title": "VideoEdit Pro",
+    "companyName": "VisionSoft",
+    "description": "Professional-grade video editing software.",
+    "size": 150,
+    "reviews": 2400,
+    "ratingAvg": 4.8,
+    "downloads": 82000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 25 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1615 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://api.iconify.design/mdi/music-note-outline.svg",
+    "title": "MusicStream",
+    "companyName": "AudioWave",
+    "description": "Stream millions of songs instantly.",
+    "size": 85,
+    "reviews": 1700,
+    "ratingAvg": 4.5,
+    "downloads": 71000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 860 }
+    ]
+  },
+
+  {
+    "id": 13,
+    "image": "https://api.iconify.design/mdi/weather-partly-cloudy.svg",
+    "title": "WeatherNow",
+    "companyName": "SkyTrack",
+    "description": "Real-time weather updates and forecasts.",
+    "size": 20,
+    "reviews": 560,
+    "ratingAvg": 4.1,
+    "downloads": 24000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 210 },
+      { "name": "5 star", "count": 120 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://api.iconify.design/mdi/heart-pulse.svg",
+    "title": "FitTrack",
+    "companyName": "HealthPlus",
+    "description": "Track your fitness and health goals.",
+    "size": 40,
+    "reviews": 980,
+    "ratingAvg": 4.3,
+    "downloads": 36000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 320 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://api.iconify.design/mdi/gamepad-variant-outline.svg",
+    "title": "GameHub",
+    "companyName": "PlayCore",
+    "description": "Access and manage all your games in one place.",
+    "size": 110,
+    "reviews": 1300,
+    "ratingAvg": 4.6,
+    "downloads": 60000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 590 }
+    ]
+  },
+
+  {
+    "id": 16,
+    "image": "https://api.iconify.design/mdi/file-document-outline.svg",
+    "title": "DocuEdit",
+    "companyName": "OfficePro",
+    "description": "Edit and manage documents efficiently.",
+    "size": 65,
+    "reviews": 1020,
+    "ratingAvg": 4.4,
+    "downloads": 41000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 360 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://api.iconify.design/mdi/vpn.svg",
+    "title": "VPN Shield",
+    "companyName": "SecureNet",
+    "description": "Browse securely with encrypted connection.",
+    "size": 35,
+    "reviews": 780,
+    "ratingAvg": 4.2,
+    "downloads": 30000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 235 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://api.iconify.design/mdi/translate.svg",
+    "title": "TranslatorX",
+    "companyName": "LinguaSoft",
+    "description": "Translate languages instantly.",
+    "size": 28,
+    "reviews": 640,
+    "ratingAvg": 4.1,
+    "downloads": 27000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 230 },
+      { "name": "5 star", "count": 140 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://api.iconify.design/mdi/monitor-screenshot.svg",
+    "title": "ScreenRec",
+    "companyName": "CaptureTech",
+    "description": "Record your screen with ease.",
+    "size": 50,
+    "reviews": 880,
+    "ratingAvg": 4.3,
+    "downloads": 35000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 275 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://api.iconify.design/mdi/folder-zip-outline.svg",
+    "title": "ZipMaster",
+    "companyName": "CompressIT",
+    "description": "Compress and extract files quickly.",
+    "size": 18,
+    "reviews": 540,
+    "ratingAvg": 4.0,
+    "downloads": 21000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 65 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 110 }
+    ]
+  },
+
+  {
+    "id": 21,
+    "image": "https://api.iconify.design/mdi/newspaper-variant-outline.svg",
+    "title": "NewsFeed",
+    "companyName": "InfoStream",
+    "description": "Stay updated with latest news.",
+    "size": 22,
+    "reviews": 620,
+    "ratingAvg": 4.1,
+    "downloads": 25000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 230 },
+      { "name": "5 star", "count": 145 }
+    ]
+  },
+  {
+    "id": 22,
+    "image": "https://api.iconify.design/mdi/calendar-month-outline.svg",
+    "title": "CalendarPro",
+    "companyName": "TimeWorks",
+    "description": "Plan your schedule smartly.",
+    "size": 26,
+    "reviews": 710,
+    "ratingAvg": 4.2,
+    "downloads": 29000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 170 }
+    ]
+  },
+  {
+    "id": 23,
+    "image": "https://api.iconify.design/mdi/folder-outline.svg",
+    "title": "FileExplorer+",
+    "companyName": "SysTools",
+    "description": "Advanced file management system.",
+    "size": 48,
+    "reviews": 820,
+    "ratingAvg": 4.3,
+    "downloads": 34000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 220 }
+    ]
+  },
+  {
+    "id": 24,
+    "image": "https://api.iconify.design/mdi/remote-desktop.svg",
+    "title": "RemoteDesk",
+    "companyName": "AccessTech",
+    "description": "Access your computer remotely.",
+    "size": 75,
+    "reviews": 940,
+    "ratingAvg": 4.4,
+    "downloads": 37000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 310 }
+    ]
+  },
+  {
+    "id": 25,
+    "image": "https://api.iconify.design/mdi/robot-outline.svg",
+    "title": "AI Writer",
+    "companyName": "SmartText",
+    "description": "Generate content with AI assistance.",
+    "size": 90,
+    "reviews": 1600,
+    "ratingAvg": 4.7,
+    "downloads": 68000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 935 }
+    ]
+  },
+
+  {
+    "id": 26,
+    "image": "https://api.iconify.design/mdi/cash-multiple.svg",
+    "title": "BudgetTrack",
+    "companyName": "FinanceCore",
+    "description": "Track your expenses and savings.",
+    "size": 32,
+    "reviews": 680,
+    "ratingAvg": 4.2,
+    "downloads": 26000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 155 }
+    ]
+  },
+  {
+    "id": 27,
+    "image": "https://api.iconify.design/mdi/file-pdf-box.svg",
+    "title": "PDF Reader+",
+    "companyName": "DocuView",
+    "description": "Read and annotate PDFs easily.",
+    "size": 42,
+    "reviews": 900,
+    "ratingAvg": 4.3,
+    "downloads": 35000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 360 },
+      { "name": "5 star", "count": 290 }
+    ]
+  },
+  {
+    "id": 28,
+    "image": "https://api.iconify.design/mdi/content-copy.svg",
+    "title": "Clipboard Manager",
+    "companyName": "QuickTools",
+    "description": "Manage copied items efficiently.",
+    "size": 12,
+    "reviews": 430,
+    "ratingAvg": 4.0,
+    "downloads": 18000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 130 },
+      { "name": "5 star", "count": 60 }
+    ]
+  },
+  {
+    "id": 29,
+    "image": "https://api.iconify.design/mdi/theme-light-dark.svg",
+    "title": "DarkMode Switch",
+    "companyName": "UI Labs",
+    "description": "Enable dark mode across apps.",
+    "size": 10,
+    "reviews": 390,
+    "ratingAvg": 3.9,
+    "downloads": 15000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 90 },
+      { "name": "5 star", "count": 50 }
+    ]
+  },
+  {
+    "id": 30,
+    "image": "https://api.iconify.design/mdi/timer-outline.svg",
+    "title": "FocusTimer",
+    "companyName": "ProductiveX",
+    "description": "Boost productivity with focus sessions.",
+    "size": 18,
+    "reviews": 560,
+    "ratingAvg": 4.2,
+    "downloads": 22000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 210 },
+      { "name": "5 star", "count": 130 }
+    ]
+  }
+]
